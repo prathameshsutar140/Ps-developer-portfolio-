@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prathamesh Sutar | Creative Developer &amp; Computer Engineering Student</title>
+    <meta
+      name="description"
+      content="Explore the portfolio of Prathamesh Sutar, a Computer Engineering student building interactive web experiences, creative applications, and AI-powered projects."
+    />
+    <meta name="author" content="Prathamesh Sutar" />
+    <meta name="theme-color" content="#06070A" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Prathamesh Sutar" />
+    <meta property="og:title" content="Prathamesh Sutar | Creative Developer &amp; Computer Engineering Student" />
+    <meta
+      property="og:description"
+      content="Explore the portfolio of Prathamesh Sutar, a Computer Engineering student building interactive web experiences, creative applications, and AI-powered projects."
+    />
+    <meta property="og:image" content="/src/assets/images/thumb_github_city_3d_1795142376351.jpg" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Prathamesh Sutar | Creative Developer &amp; Computer Engineering Student" />
+    <meta
+      name="twitter:description"
+      content="Explore the portfolio of Prathamesh Sutar, a Computer Engineering student building interactive web experiences, creative applications, and AI-powered projects."
+    />
+    <meta name="twitter:image" content="/src/assets/images/thumb_github_city_3d_1795142376351.jpg" />
+
+    <!-- Favicon -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2306070A'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%232563EB' stroke-width='2' stroke-opacity='0.6'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%23F8FAFC' font-family='system-ui,sans-serif' font-weight='700' font-size='26' letter-spacing='-1'%3EPS%3C/text%3E%3C/svg%3E"
+    />
+
+    <!-- Typography: Bricolage Grotesque (Display), Plus Jakarta Sans (Body), JetBrains Mono (Code/Tabular) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Prathamesh Sutar",
+        "jobTitle": "Computer Engineering Student & Creative Developer",
+        "description": "Computer Engineering student at S.E.S. Polytechnic, Solapur building interactive web experiences, 3D applications, and AI-powered tools.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Solapur",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "S.E.S. Polytechnic, Solapur"
+        },
+        "sameAs": [
+          "https://github.com/prathameshsutar140",
+          "https://www.linkedin.com/in/prathamesh-sutar-/"
+        ]
+      }
+    </script>
+
+    <!-- Prevent theme flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('ps-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          if (theme === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#06070A] dark:text-slate-100 antialiased selection:bg-blue-600/25 selection:text-blue-700 dark:selection:text-blue-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
